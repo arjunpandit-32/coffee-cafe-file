@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+<style>
+  body {
+    background-image: linear-gradient(to right, rgb(21, 21, 21), rgb(0, 0, 0));
+  }
+
+  .navbar-brand {
+    padding-left: 120px;
+  }
+
+  .navbar-nav {
+    font-size: 25px;
+    font-weight: 600;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    gap: 15px;
+  }
+
+  .navbar {
+    background: transparent !important;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #333;
+    padding: 15px 20px;
+    color: #fff;
+    z-index: 1000;
+  }
+
+  .nav-link {
+    color: #fff !important;
+  }
+
+  .nav-link:hover {
+    color: #f90355;
+  }
+
+  .gradient-button {
+    margin-right: 90px;
+    width: 140px;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(to right #00c6ff, #0072ff, #c471ed, #f64f59);
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+    transition: transform 0.2, box-shadow 0.2;
+
+  }
+
+  .gradient-button:hover {
+    transform: translateY(-2px);
+    box-shadow: o 4px 12px rgba(0, 0, 0, 0.3);
+  }
+
+  .rahul h1 {
+    font-size: 80px;
+    color: #ffffffb7;
+    padding-left: 100px;
+    padding-top: 140px;
+    font-weight: 700;
+  }
+
+  .rahul p {
+    font-size: 25px;
+    color: #ffffffb7;
+    padding-left: 100px;
+    padding-top: 10px;
+  }
+
+  /* button */
+  .btn {
+    margin-left: 100px;
+    margin-top: 0;
+    padding: 15px 40px;
+    border: none;
+    outline: none;
+    color: #797979;
+    cursor: pointer;
+    position: relative;
+    z-index: 0;
+    border-radius: 12px;
+  }
+
+  .btn::after {
+    content: "";
+    z-index: -1;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: #ac4949;
+    left: 0;
+    top: 0;
+    border-radius: 10px;
+  }
+
+  /* glow */
+  .btn::before {
+    content: "";
+    background: linear-gradient(45deg,
+        #FF0000, #FF7300, #FFFB00, #48FF00,
+        #00FFD5, #1234df, #FF00C8, #FF0000, #FFFB00);
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    background-size: 600%;
+    z-index: -1;
+    width: calc(100% + 4px);
+    height: calc(100% + 4px);
+    filter: blur(8px);
+    animation: glowing 20s linear infinite;
+    transition: opacity .3s ease-in-out;
+    border-radius: 10px;
+    opacity: 0;
+  }
+
+  @keyframes glowing {
+    0% {
+      background-position: 0 0;
+    }
+
+    50% {
+      background-position: 400% 0;
+    }
+
+    100% {
+      background-position: 0 0;
+    }
+  }
+
+  /* hover */
+  .btn:hover::before {
+    opacity: 1;
+  }
+
+  .btn:active:after {
+    background: transparent;
+  }
+
+  .btn:active {
+    color: #f3088d;
+    font-weight: bold;
+  }
+
+  .btnn {
+    margin-left: 30px;
+    margin-top: 0px;
+    padding: 15px 40px;
+    border: none;
+    outline: none;
+    color: #ffffff;
+    cursor: pointer;
+    position: relative;
+    z-index: 0;
+    border-radius: 12px;
+  }
+
+  .btnn::after {
+    content: "";
+    z-index: -1;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: #000000;
+    left: 0;
+    top: 0;
+    border-radius: 10px;
+  }
+
+  /* glow */
+  .btnn::before {
+    content: "";
+    background: linear-gradient(45deg,
+        #FF0000, #FF7300, #FFFB00, #48FF00,
+        #00FFD5, #1234df, #FF00C8, #FF0000, #FFFB00);
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    background-size: 600%;
+    z-index: -1;
+    width: calc(100% + 4px);
+    height: calc(100% + 4px);
+    filter: blur(8px);
+    animation: glowing 20s linear infinite;
+    transition: opacity .3s ease-in-out;
+    border-radius: 10px;
+    opacity: 0;
+  }
+
+  @keyframes glowing {
+    0% {
+      background-position: 0 0;
+    }
+
+    50% {
+      background-position: 400% 0;
+    }
+
+    100% {
+      background-position: 0 0;
+    }
+  }
+
+  /* hover */
+  .btnn:hover::before {
+    opacity: 1;
+  }
+
+  .btnn:active:after {
+    background: transparent;
+  }
+
+  .btnn:active {
+    color: #f3088d;
+    font-weight: bold;
+  }
+
+  .babu img {
+    padding-left: 80px;
+    padding-top: 80px;
+    width: 90%;
+  }
+
+  .col h1 {
+    padding-left: 100px;
+    color: #ffffffcb;
+    font-size: 30px;
+    padding-top: 110px;
+  }
+
+  .col p {
+    padding-left: 100px;
+    color: #ffffffcb;
+    font-size: 17px;
+    padding-top: 10px;
+
+  }
+
+  .col .btnn {
+    margin-left: 330px;
+    margin-top: 300px;
+    padding: 30px 115px;
+    border: none;
+    outline: none;
+    font-weight: 700;
+    color: #ffffff;
+    cursor: pointer;
+    position: relative;
+    z-index: 0;
+    border-radius: 12px;
+  }
+
+  .col .btnn::after {
+    content: "";
+    z-index: -1;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: #171515d2;
+    left: 0;
+    top: 0;
+    border-radius: 10px;
+  }
+
+  /* glow */
+  .col .btnn::before {
+    content: "";
+    background: linear-gradient(45deg,
+        #FF0000, #FF7300, #FFFB00, #48FF00,
+        #00FFD5, #1234df, #FF00C8, #FF0000, #FFFB00);
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    background-size: 600%;
+    z-index: -1;
+    width: calc(100% + 4px);
+    height: calc(100% + 4px);
+    filter: blur(8px);
+    animation: glowing 20s linear infinite;
+    transition: opacity .3s ease-in-out;
+    border-radius: 10px;
+    opacity: 0;
+  }
+
+  @keyframes glowing {
+    0% {
+      background-position: 0 0;
+    }
+
+    50% {
+      background-position: 400% 0;
+    }
+
+    100% {
+      background-position: 0 0;
+    }
+  }
+
+  /* hover */
+  .col .btnn:hover::before {
+    opacity: 1;
+  }
+
+  .col .btnn:active:after {
+    background: transparent;
+  }
+
+  .col .btnn:active {
+    color: #f3088d;
+    font-weight: bold;
+  }
+
+  .col .btnnn {
+    margin-left: 330px;
+    margin-top: 20px;
+    padding: 30px 115px;
+    border: none;
+    outline: none;
+    color: #ffffff;
+    cursor: pointer;
+    position: relative;
+    z-index: 0;
+    border-radius: 12px;
+  }
+
+  .col .btnnn::after {
+    content: "";
+    z-index: -1;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: #171515d2;
+    left: 0;
+    top: 0;
+    border-radius: 10px;
+  }
+
+  /* glow */
+  .col .btnnn::before {
+    content: "";
+    background: linear-gradient(45deg,
+        #FF0000, #FF7300, #FFFB00, #48FF00,
+        #00FFD5, #1234df, #FF00C8, #FF0000, #FFFB00);
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    background-size: 600%;
+    z-index: -1;
+    width: calc(100% + 4px);
+    height: calc(100% + 4px);
+    filter: blur(8px);
+    animation: glowing 20s linear infinite;
+    transition: opacity .3s ease-in-out;
+    border-radius: 10px;
+    opacity: 0;
+  }
+
+  @keyframes glowing {
+    0% {
+      background-position: 0 0;
+    }
+
+    50% {
+      background-position: 400% 0;
+    }
+
+    100% {
+      background-position: 0 0;
+    }
+  }
+
+  /* hover */
+  .col .btnnn:hover::before {
+    opacity: 1;
+  }
+
+  .col .btnnn:active:after {
+    background: transparent;
+  }
+
+  .col .btnnn:active {
+    color: #f3088d;
+    font-weight: bold;
+  }
+
+  .ramu img {
+    padding-left: 190px;
+    padding-top: 140px;
+  }
+
+  .anu img {
+    padding-top: 100px;
+
+  }
+</style>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"><img src="Screenshot_2025-07-05_093000-removebg-preview.png" alt=""></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Link</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Dropdown
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Another action</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+          </li>
+        </ul>
+        <img src="Screenshot 2025-07-05 093820.png" alt="" width="100px">
+        &nbsp; &nbsp;
+        <button class="gradient-button" type="submit">start for free</button>
+      </div>
+    </div>
+  </nav>
+  <div class="rahul">
+    <h1>NOVA--AI-POWAREADSAAS <br>
+      LANDING PAGE TEMPLATES</h1>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aperiam ipsam est aliquid enim <br>quiaeaeum assumenda,
+      nulla voluptas commodi, officia doloremque perferendis <br> praesentium delectus fuga error! </p>
+    <button class="btn"> COLNE FOR FREE</button> <button class="btnn"> PRIEVIEW </button>
+  </div>
+  <div class="babu">
+    <img src="Screenshot 2025-07-06 135329.png" alt="">
+  </div>
+  <section>
+    <div class=" text">
+      <div class="row align-items-">
+        <div class="col">
+          <h1>ABOUT</h1>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. A porro tenetur velit illo quis fugit minima
+            dolore odit ullam unde mollitia earum quia nam, magnam nemo excepturi in ut qui quod eveniet quam tempora!
+            Nesciunt illo dolorum quibusdam commodi soluta omnis ut id fuga suscipit quas vero itaque numquam
+            accusantium maxime, inventore architecto tempore! Illum blanditiis delectus laborum, omnis dolore molestias
+            aspernatur praesentium fugit facilis debitis consectetur. Fuga, blanditiis in.
+          </p> <br> <br>
+          <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quas est deleniti inventore recusandae eaque
+            libero illum totam veniam voluptate quis distinctio eos minima eius unde voluptates doloremque laudantium
+            cum ipsum quasi eligendi, temporibus consequuntur aliquam? Nemo aliquid iusto officiis laborum!</p> <br>
+          <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sapiente ab amet, adipisci aperiam quos rerum
+            expedita praesentium veritatis repellat voluptates dignissimos repudiandae quis. Vel quisquam iure tenetur
+            odit, sint fugit quia fugiat voluptatem, incidunt voluptas, excepturi eos sequi aliquam vero delectus quos
+            praesentium repellendus quo quam deserunt odio perspiciatis. Enim!</p>
+        </div>
+        <div class="col">
+          <button class="btnn"> <img src="Screenshot_2025-07-03_094318-removebg-preview.png" alt="" width="20px">
+            &nbsp;web-studio</button>
+          <button class="btnnn"> <img src="Screenshot_2025-07-03_094318-removebg-preview.png" alt="" width="20px">
+            &nbsp;arjun-pndtt</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="ramu">
+    <img src="Blue Simple Professional CV Resume.png" alt="" width="80%" height="900px">
+  </div>
+  <div class="anu">
+    <img src="black-aesthetic-background-lc4sb-removebg-preview.png" alt="" width="100%" height="590px">
+  </div>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+</html>
